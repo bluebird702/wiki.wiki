@@ -1,4 +1,0 @@
-* Scala
-* Test
-* Test
-* Test
